@@ -34,6 +34,12 @@ public class Main {
             // Display after issue
             library.displayBooks();
 
+            // Search book by title
+            System.out.println("\n--- Search Book By Title ---");
+            library.searchBookByTitle("Java Programming");
+            library.searchBookByTitle("Python Basics");
+            library.searchBookByTitle("C Programming");
+
             // Return book
             System.out.println("\n--- Return Book ---");
             t1.returnBook();

@@ -8,7 +8,21 @@ public class Library {
         books.add(book);
         System.out.println("Book added successfully!");
     }
+    public void searchBookByTitle(String title) {
+        boolean found = false;
 
+        for (Book book : books) {
+            if (book.getTitle().equalsIgnoreCase(title)) {
+                System.out.println("Book Found: " + book.getTitle());
+                found = true;
+                break;
+            }
+        }
+
+        if (!found) {
+            System.out.println("Book not found!");
+        }
+    }
     public void displayBooks() {
         System.out.println("\n--- Library Books ---");
 
